@@ -17,7 +17,7 @@
     "author": "Hasan Can",
     "license": "MIT",
     "devDependencies": {
-        "vite": "^7.3.1"
+        "vite": "^7.3.2"
     },
     "dependencies": {
         "three": "^0.160.0"
